@@ -1,0 +1,6 @@
+numpy
+sounddevice
+pyserial
+openai
+gpiozero
+lgpio
